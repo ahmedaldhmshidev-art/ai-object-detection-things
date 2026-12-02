@@ -19,11 +19,23 @@
 
 ---
 
-## صور المشروع
+## قبل وبعد الاكتشاف | Before & After
 
-| الصورة الأصلية (<span dir="ltr">Input Image</span>) | نتيجة الاكتشاف (<span dir="ltr">Detection Result</span>) |
-| :---: | :---: |
-| <img src="img/img4.jpg" width="260" alt="Input Image" /><br /><sub>الصورة قبل تنفيذ الكشف</sub> | <img src="img/img%20detection%20things.png" width="260" alt="Detection Result" /><br /><sub>الكائنات المحددة بالإطارات وأسماء الفئات</sub> |
+### قبل الاكتشاف (الصورة الأصلية)
+
+<div dir="ltr">
+
+![Before Detection - Input Image](img/img4.jpg)
+
+</div>
+
+### بعد الاكتشاف (نتيجة تحديد الكائنات)
+
+<div dir="ltr">
+
+![After Detection - Output Image](img/img%20detection%20things.png)
+
+</div>
 
 ---
 
@@ -113,11 +125,15 @@ The project detects and identifies objects within images, highlighting their loc
 
 ---
 
-## Screenshots
+## Before & After Detection
 
-| Input Image | Detection Result |
-| :---: | :---: |
-| <img src="img/img4.jpg" width="260" alt="Input Image" /><br /><sub>Original image before detection</sub> | <img src="img/img%20detection%20things.png" width="260" alt="Detection Result" /><br /><sub>Detected objects with bounding boxes and labels</sub> |
+### Before Detection (Original Input Image)
+
+![Before Detection - Input Image](img/img4.jpg)
+
+### After Detection (Detected Objects & Bounding Boxes)
+
+![After Detection - Output Image](img/img%20detection%20things.png)
 
 ---
 
